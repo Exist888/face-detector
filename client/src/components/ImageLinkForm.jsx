@@ -30,7 +30,7 @@ export function ImageLinkForm({
             const facesFromServer = await fetchFacesFromServer(input);
             setFaces(facesFromServer);
         } catch (err) {
-            setError(err?.message || "Something went wrong. Please try again.");
+            setError("We couldn't detect any faces. Please check the image URL and try again.");
             setImageUrl("");
         }
         setInput("");

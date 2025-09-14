@@ -11,15 +11,14 @@ export async function fetchFacesFromServer(input) {
         const result = await response.json();
         
         if (!response.ok) {
-            // Throw the backend's custom error message
-            throw new Error(result.error || "Face detection failed.");
+            throw new Error("Face detection failed.");
         }
 
         const faces = result.data.faces;
         return faces;
 
     } catch (error) {
-        console.error("Error fetching from server: ", error);
+        console.error("Error fetching from server.");
         throw error; // Re-throw so component can handle it
     }
 }

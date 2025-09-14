@@ -16,7 +16,7 @@ export async function signUpUser(credentials) {
             return { 
                 success: false, 
                 status: response.status,
-                error: data.error || "Sign up failed" 
+                error: "Sign up failed." 
             };
         }
 
@@ -27,7 +27,7 @@ export async function signUpUser(credentials) {
         }
 
     } catch (error) {
-        console.error("Error signing up: ", error);
+        console.error("Error signing up.");
         // Return consistent error object
         return { 
             success: false, 

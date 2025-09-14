@@ -33,9 +33,8 @@ export function SignUpSection({ onRouteChange, isSignedIn, setIsSignedIn, setUse
                 setUser(result?.data || {});
                 onRouteChange("/home");
             } else if (result.status === 429) {
-                setError(result.error || "5 requests per minute max. Please wait one minute, then try again.");
+                setError("5 requests per minute max. Please wait one minute, then try again.");
             } else {
-                console.error(result.error || "Sign up failed.");
                 if (result.status === 409) {
                     setError("Email already in use. Try signing in instead.")
                 } else {
@@ -43,7 +42,7 @@ export function SignUpSection({ onRouteChange, isSignedIn, setIsSignedIn, setUse
                 }
             }
         } catch (err) {
-            console.error("Error signing up: ", err);
+            console.error("Error signing up.");
         }
         setIsLoading(false);
     }

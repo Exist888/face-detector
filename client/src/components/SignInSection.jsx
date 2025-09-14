@@ -33,12 +33,12 @@ export function SignInSection({ onRouteChange, isSignedIn, setIsSignedIn, setUse
                 setUser(result?.data || {});
                 onRouteChange("/home");
             } else if (result.status === 429) {
-                setError(result.error || "5 requests per minute max. Please wait one minute, then try again.");
+                setError("5 requests per minute max. Please wait one minute, then try again.");
             } else {
-                setError(result.error || "Failed to sign in. Please try again.");
+                setError("Failed to sign in. Please try again.");
             }
         } catch (err) {
-            console.error("Error signing in: ", err);
+            console.error("Error signing in.");
         }
         setIsLoading(false);
     }

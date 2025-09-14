@@ -10,8 +10,7 @@ export async function updateUserEntries(user) {
         });
         
         if (!response.ok) {
-            const errorData = await response.json();
-            return { success: false, error: errorData.error || "User not found" };
+            return { success: false, status: response.status, error: "User not found." };
         }
 
         // Parse the json response and return data for frontend to check whether success or error
@@ -19,8 +18,8 @@ export async function updateUserEntries(user) {
         return data;
 
     } catch (error) {
-        console.error("Error searching for user: ", error);
+        console.error("Error searching for user.");
         // Return consistent error object
-        return { success: false, error: "Network error" };
+        return { success: false, status: 500, error: "Network error." };
     }
 }
