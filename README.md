@@ -2,10 +2,7 @@
 ### AI-powered face detection demo
 
 - Project built for the **Zero To Mastery** Full Stack Web Development course.
-- Securely create a user account (passwords encrypted with bcrypt).
-- Submit the URL of any image containing faces.
-- The app will detect and highlight any visible faces in the image.
-- Ready to try it out? [**Launch the app**](https://face-detector-exist888.netlify.app/)
+- This project is a learning exercise to explore React, Express, SQL, and AI integration. I have retired the live demo as I have shifted my focus to custom portfolio projects.
 <br/>
 
 <img src="https://github.com/user-attachments/assets/36273f11-bee1-468b-b839-b5bc23fae54c" alt="Face Detector Hero Image" width="620" />
