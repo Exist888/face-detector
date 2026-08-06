@@ -1,8 +1,8 @@
 # Face Detector App
 ### AI-powered face detection demo
 
-- Project built for the **Zero To Mastery** Full Stack Web Development course.
-- This project is a learning exercise to explore React, Express, SQL, and AI integration. I have retired the live demo as I have shifted my focus to custom portfolio projects.
+- I built this project as a learning exercise to explore React, Express, SQL, and AI integration as part of the **Zero To Mastery** Full Stack Web Development course.
+- I retired the live demo as I shifted my focus to custom portfolio projects.
 <br/>
 
 <img src="https://github.com/user-attachments/assets/36273f11-bee1-468b-b839-b5bc23fae54c" alt="Face Detector Hero Image" width="620" />
